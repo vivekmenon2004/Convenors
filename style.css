@@ -267,6 +267,17 @@ ul, ol {
   height: 38px;
 }
 
+.navbar__naac {
+  height: 44px;
+  width: auto;
+  flex-shrink: 0;
+  transition: height var(--transition-base);
+}
+
+.site-header.is-scrolled .navbar__naac {
+  height: 36px;
+}
+
 .navbar__toggle {
   display: inline-flex;
   flex-direction: column;
@@ -361,22 +372,6 @@ ul, ol {
               linear-gradient(180deg, rgba(12, 45, 85, 0.45) 0%, rgba(9, 28, 56, 0.78) 100%);
   z-index: 1;
   pointer-events: none;
-}
-
-.hero__naac {
-  position: absolute;
-  top: 16px;
-  right: 16px;
-  z-index: 3;
-  background: rgba(255, 255, 255, 0.94);
-  padding: 8px;
-  border-radius: var(--radius-md);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
-}
-
-.hero__naac img {
-  width: 68px;
-  height: auto;
 }
 
 .hero__content {
@@ -1171,12 +1166,6 @@ ul, ol {
    Responsive Breakpoints (Mobile-first -> Tablet 768px -> Desktop 1024px)
    ========================================================================== */
 @media (max-width: 639px) {
-  .hero__naac {
-    position: static;
-    width: fit-content;
-    margin: 0 auto 20px;
-  }
-
   /* Stack tables cleanly on narrow mobile (360px) */
   .data-table thead {
     display: none;
@@ -1281,15 +1270,6 @@ ul, ol {
 
   .hero {
     padding-block: 96px 104px;
-  }
-
-  .hero__naac {
-    top: 24px;
-    right: 32px;
-  }
-
-  .hero__naac img {
-    width: 86px;
   }
 }
 
