@@ -387,14 +387,14 @@ function initNeuralCanvas() {
   function resize() {
     width = canvas.width = canvas.offsetWidth;
     height = canvas.height = canvas.offsetHeight;
-    const count = Math.min(48, Math.max(18, Math.floor((width * height) / 22000)));
+    const count = Math.min(64, Math.max(24, Math.floor((width * height) / 15000)));
     nodes = Array.from({ length: count }, (_, idx) => ({
       x: Math.random() * width,
       y: Math.random() * height,
-      vx: (Math.random() - 0.5) * 0.45,
-      vy: (Math.random() - 0.5) * 0.45,
-      r: idx % 5 === 0 ? 3 : 2,
-      accent: idx % 5 === 0
+      vx: (Math.random() - 0.5) * 0.35,
+      vy: (Math.random() - 0.5) * 0.35,
+      r: idx % 6 === 0 ? 2.8 : 1.7,
+      accent: idx % 6 === 0
     }));
   }
 
@@ -416,11 +416,11 @@ function initNeuralCanvas() {
         const dx = a.x - b.x;
         const dy = a.y - b.y;
         const dist = Math.hypot(dx, dy);
-        if (dist < 145) {
-          const alpha = (1 - dist / 145) * 0.28;
+        if (dist < 155) {
+          const alpha = (1 - dist / 155) * 0.22;
           ctx.strokeStyle = a.accent || b.accent
-            ? `rgba(155, 3, 2, ${alpha * 1.35})`
-            : `rgba(255, 255, 255, ${alpha})`;
+            ? `rgba(210, 48, 47, ${alpha * 1.15})`
+            : `rgba(186, 210, 255, ${alpha})`;
           ctx.lineWidth = 1;
           ctx.beginPath();
           ctx.moveTo(a.x, a.y);
@@ -429,8 +429,16 @@ function initNeuralCanvas() {
         }
       }
 
+      // Draw subtle halo on accent nodes
+      if (a.accent) {
+        ctx.fillStyle = "rgba(155, 3, 2, 0.22)";
+        ctx.beginPath();
+        ctx.arc(a.x, a.y, a.r * 2.6, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
       // Draw node
-      ctx.fillStyle = a.accent ? "rgba(218, 52, 51, 0.85)" : "rgba(255, 255, 255, 0.65)";
+      ctx.fillStyle = a.accent ? "rgba(239, 68, 68, 0.85)" : "rgba(219, 234, 254, 0.58)";
       ctx.beginPath();
       ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
       ctx.fill();
