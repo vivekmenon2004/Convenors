@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>International Conference on AI for All | Marian College Kuttikkanam (Autonomous)</title>
+  <meta name="description" content="International Conference on AI for All, organised by the PG Department of Computer Applications, Marian College Kuttikkanam (Autonomous), Idukki, Kerala.">
+
+  <!-- Marian College Official Typography: Montserrat (headings/buttons) & Poppins (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =====================================================================
+       TOP UTILITY BAR (links back to main Marian College website)
+       ===================================================================== -->
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <a href="https://mariancollege.org/" class="top-bar__back" target="_blank" rel="noopener noreferrer">
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
+        </svg>
+        <span>Marian College Kuttikkanam (Autonomous)</span>
+      </a>
+      <div class="top-bar__meta">
+        <span>PG Department of Computer Applications</span>
+        <span class="top-bar__divider" aria-hidden="true">|</span>
+        <a href="mailto:mariancollege@mariancollege.org">mariancollege@mariancollege.org</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       1. STICKY NAVBAR
+       ===================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container navbar">
+      <a href="#home" class="navbar__brand" aria-label="International Conference on AI for All - Home">
+        <img
+          src="https://mariancollege.org/wp-content/uploads/2023/03/marian-college-02.png"
+          alt="Marian College Kuttikkanam (Autonomous) Logo"
+          class="navbar__logo"
+          width="190"
+          height="54"
+        >
+      </a>
+
+      <button
+        class="navbar__toggle"
+        id="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+
+      <nav class="navbar__nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="navbar__list">
+          <li><a href="#home" class="navbar__link is-active">Home</a></li>
+          <li><a href="#about" class="navbar__link">About</a></li>
+          <li><a href="#committee" class="navbar__link">Committee</a></li>
+          <li><a href="#speakers" class="navbar__link">Speakers</a></li>
+          <li><a href="#schedule" class="navbar__link">Schedule</a></li>
+          <li><a href="#register" class="navbar__link">Register</a></li>
+          <li><a href="#contact" class="navbar__link">Contact</a></li>
+        </ul>
+        <a href="#register" class="btn btn--primary btn--sm navbar__cta">Register Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =====================================================================
+         2. HERO SECTION
+         ===================================================================== -->
+    <section class="hero" id="home">
+      <canvas id="neural-canvas" class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <!-- NAAC Badge matching mariancollege.org home page -->
+      <div class="hero__naac">
+        <img
+          src="https://mariancollege.org/wp-content/themes/marian-college/assets/img/naac-marian.svg"
+          alt="NAAC Accreditation Badge - Marian College Kuttikkanam"
+          width="110"
+          height="110"
+        >
+      </div>
+
+      <div class="container hero__content">
+        <span class="hero__badge">International Academic Conference</span>
+        <h1 class="hero__title">International Conference on AI for All</h1>
+        <p class="hero__subtitle">
+          Organised by PG Department of Computer Applications, Marian College Kuttikkanam (Autonomous)
+        </p>
+
+        <div class="hero__meta">
+          <div class="hero__meta-item">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+            <!-- REPLACE ME: Update conference date when finalised -->
+            <span id="hero-date-text">[DATE &ndash; TBD]</span>
+          </div>
+          <div class="hero__meta-item">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>Marian College Kuttikkanam, Idukki, Kerala</span>
+          </div>
+        </div>
+
+        <div class="hero__actions">
+          <a href="#register" class="btn btn--crimson">Register Now</a>
+          <a href="#tracks" class="btn btn--outline-light">Call for Papers</a>
+        </div>
+
+        <!-- Live Countdown Timer (configured via CONFERENCE_DATE in script.js) -->
+        <div class="countdown" aria-label="Countdown to conference">
+          <div class="countdown__item">
+            <span class="countdown__value" id="cd-days">--</span>
+            <span class="countdown__label">Days</span>
+          </div>
+          <div class="countdown__item">
+            <span class="countdown__value" id="cd-hours">--</span>
+            <span class="countdown__label">Hours</span>
+          </div>
+          <div class="countdown__item">
+            <span class="countdown__value" id="cd-minutes">--</span>
+            <span class="countdown__label">Minutes</span>
+          </div>
+          <div class="countdown__item">
+            <span class="countdown__value" id="cd-seconds">--</span>
+            <span class="countdown__label">Seconds</span>
+          </div>
+        </div>
+        <p class="countdown__note" id="countdown-note">Tentative target countdown &mdash; update <code>CONFERENCE_DATE</code> in <code>script.js</code></p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. ABOUT THE CONFERENCE
+         ===================================================================== -->
+    <section class="section section--white" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__eyebrow">About the Conference</span>
+          <h2 class="section-header__title">Democratising Artificial Intelligence for Society</h2>
+          <div class="section-header__rule"></div>
+        </div>
+
+        <div class="about-intro reveal">
+          <!-- REPLACE ME: Replace this placeholder overview with the official conference concept note -->
+          <p>
+            The <strong>International Conference on AI for All</strong>, hosted by the PG Department of Computer Applications at Marian College Kuttikkanam (Autonomous), brings together researchers, educators, industry practitioners, and students to explore how artificial intelligence can be made accessible, ethical, and impactful across every sector of society. This placeholder text can be updated with the official conference theme, objectives, and publication details.
+          </p>
+        </div>
+
+        <div class="highlights-grid">
+          <article class="card highlight-card reveal">
+            <div class="highlight-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z"/>
+              </svg>
+            </div>
+            <h3 class="highlight-card__title">Keynotes</h3>
+            <p class="highlight-card__text">Inspiring plenary addresses by leading AI scientists, academic pioneers, and industry innovators from across the globe.</p>
+          </article>
+
+          <article class="card highlight-card reveal">
+            <div class="highlight-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/>
+              </svg>
+            </div>
+            <h3 class="highlight-card__title">Paper Presentations</h3>
+            <p class="highlight-card__text">Peer-reviewed technical sessions showcasing original research, case studies, and emerging AI applications.</p>
+          </article>
+
+          <article class="card highlight-card reveal">
+            <div class="highlight-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5"/>
+              </svg>
+            </div>
+            <h3 class="highlight-card__title">Workshops</h3>
+            <p class="highlight-card__text">Hands-on tutorials on Generative AI, responsible deployment, and applied machine learning workflows.</p>
+          </article>
+
+          <article class="card highlight-card reveal">
+            <div class="highlight-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/>
+              </svg>
+            </div>
+            <h3 class="highlight-card__title">Networking</h3>
+            <p class="highlight-card__text">Dedicated forums for academic-industry collaboration, doctoral mentoring, and interdisciplinary research exchange.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. KEY PEOPLE / RESOURCE PERSONS (Data-driven from script.js)
+         ===================================================================== -->
+    <section class="section section--tint" id="committee">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__eyebrow">Leadership &amp; Governance</span>
+          <h2 class="section-header__title">Key People &amp; Resource Persons</h2>
+          <div class="section-header__rule"></div>
+        </div>
+
+        <!-- Category filter tabs -->
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filter committee members">
+          <button type="button" class="filter-tab is-active" data-committee-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-tab" data-committee-filter="chiefPatron" role="tab" aria-selected="false">Chief Patron</button>
+          <button type="button" class="filter-tab" data-committee-filter="patron" role="tab" aria-selected="false">Patron</button>
+          <button type="button" class="filter-tab" data-committee-filter="advisors" role="tab" aria-selected="false">Board of Advisors</button>
+          <button type="button" class="filter-tab" data-committee-filter="convenors" role="tab" aria-selected="false">Convenors</button>
+          <button type="button" class="filter-tab" data-committee-filter="organisingCommittee" role="tab" aria-selected="false">Organising Committee</button>
+        </div>
+
+        <!-- Rendered dynamically from COMMITTEE_DATA in script.js -->
+        <div id="committee-container" class="committee-blocks"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. KEYNOTE SPEAKERS / INVITED TALKS (Data-driven from script.js)
+         ===================================================================== -->
+    <section class="section section--white" id="speakers">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__eyebrow">Distinguished Voices</span>
+          <h2 class="section-header__title">Keynote Speakers &amp; Invited Talks</h2>
+          <div class="section-header__rule"></div>
+        </div>
+
+        <!-- Rendered dynamically from SPEAKERS_DATA in script.js -->
+        <div id="speakers-container" class="people-grid people-grid--4"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. TRACKS / THEMES
+         ===================================================================== -->
+    <section class="section section--tint" id="tracks">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__eyebrow">Call for Papers</span>
+          <h2 class="section-header__title">Conference Tracks &amp; Themes</h2>
+          <div class="section-header__rule"></div>
+        </div>
+
+        <div class="tracks-grid">
+          <article class="card track-card reveal">
+            <div class="track-card__header">
+              <span class="track-card__num">01</span>
+              <h3 class="track-card__title">Generative AI</h3>
+            </div>
+            <p class="track-card__text">Large language models, multimodal synthesis, foundation models, prompt engineering, and domain-adapted generative systems.</p>
+          </article>
+
+          <article class="card track-card reveal">
+            <div class="track-card__header">
+              <span class="track-card__num">02</span>
+              <h3 class="track-card__title">AI in Education</h3>
+            </div>
+            <p class="track-card__text">Adaptive learning platforms, intelligent tutoring systems, automated assessment, and inclusive pedagogy powered by AI.</p>
+          </article>
+
+          <article class="card track-card reveal">
+            <div class="track-card__header">
+              <span class="track-card__num">03</span>
+              <h3 class="track-card__title">Ethics &amp; Responsible AI</h3>
+            </div>
+            <p class="track-card__text">Algorithmic fairness, explainability, AI governance, data privacy, bias mitigation, and human-centric regulatory frameworks.</p>
+          </article>
+
+          <article class="card track-card reveal">
+            <div class="track-card__header">
+              <span class="track-card__num">04</span>
+              <h3 class="track-card__title">AI for Healthcare</h3>
+            </div>
+            <p class="track-card__text">Medical imaging diagnostics, predictive clinical analytics, drug discovery, and accessible telemedicine solutions.</p>
+          </article>
+
+          <article class="card track-card reveal">
+            <div class="track-card__header">
+              <span class="track-card__num">05</span>
+              <h3 class="track-card__title">AI for Sustainability</h3>
+            </div>
+            <p class="track-card__text">Climate modelling, precision agriculture, smart energy grids, biodiversity conservation, and green computing.</p>
+          </article>
+
+          <article class="card track-card reveal">
+            <div class="track-card__header">
+              <span class="track-card__num">06</span>
+              <h3 class="track-card__title">Data Science &amp; ML</h3>
+            </div>
+            <p class="track-card__text">Deep learning architectures, edge AI, federated learning, big data pipelines, and real-world predictive analytics.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7. IMPORTANT DATES (TIMELINE)
+         ===================================================================== -->
+    <section class="section section--white" id="dates">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__eyebrow">Key Milestones</span>
+          <h2 class="section-header__title">Important Dates</h2>
+          <div class="section-header__rule"></div>
+        </div>
+
+        <!-- REPLACE ME: Update [TBD] dates when finalised -->
+        <ol class="timeline reveal">
+          <li class="timeline__item">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="card timeline__card">
+              <span class="timeline__badge">[TBD]</span>
+              <h3 class="timeline__title">Paper Submission Deadline</h3>
+              <p class="timeline__desc">Full paper and extended abstract submission portal closes.</p>
+            </div>
+          </li>
+
+          <li class="timeline__item">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="card timeline__card">
+              <span class="timeline__badge">[TBD]</span>
+              <h3 class="timeline__title">Notification of Acceptance</h3>
+              <p class="timeline__desc">Peer-review decisions communicated to corresponding authors.</p>
+            </div>
+          </li>
+
+          <li class="timeline__item">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="card timeline__card">
+              <span class="timeline__badge">[TBD]</span>
+              <h3 class="timeline__title">Registration Deadline</h3>
+              <p class="timeline__desc">Final date for early-bird and author registration confirmation.</p>
+            </div>
+          </li>
+
+          <li class="timeline__item">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="card timeline__card">
+              <span class="timeline__badge">[TBD]</span>
+              <h3 class="timeline__title">Conference Dates</h3>
+              <p class="timeline__desc">Two-day International Conference at Marian College Kuttikkanam.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         8. PROGRAMME SCHEDULE (Tabbed Day 1 / Day 2)
+         ===================================================================== -->
+    <section class="section section--tint" id="schedule">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__eyebrow">Agenda</span>
+          <h2 class="section-header__title">Programme Schedule</h2>
+          <div class="section-header__rule"></div>
+        </div>
+
+        <div class="schedule-tabs reveal" role="tablist" aria-label="Conference schedule days">
+          <button type="button" class="schedule-tab is-active" data-day="day1" role="tab" aria-selected="true" aria-controls="panel-day1">Day 1 &mdash; [TBD]</button>
+          <button type="button" class="schedule-tab" data-day="day2" role="tab" aria-selected="false" aria-controls="panel-day2">Day 2 &mdash; [TBD]</button>
+        </div>
+
+        <!-- REPLACE ME: Update schedule rows with confirmed times, speakers, and venues -->
+        <div id="panel-day1" class="schedule-panel is-active reveal" role="tabpanel">
+          <div class="table-wrap card">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Time</th>
+                  <th scope="col">Session</th>
+                  <th scope="col">Speaker / Venue</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Time">09:00 AM &ndash; 09:45 AM</td>
+                  <td data-label="Session">Registration &amp; Welcome Kit Distribution</td>
+                  <td data-label="Speaker / Venue">Main Auditorium Lobby</td>
+                </tr>
+                <tr>
+                  <td data-label="Time">09:45 AM &ndash; 10:45 AM</td>
+                  <td data-label="Session">Inaugural Ceremony &amp; Presidential Address</td>
+                  <td data-label="Speaker / Venue">Patrons &amp; Chief Guest &bull; Main Auditorium</td>
+                </tr>
+                <tr>
+                  <td data-label="Time">11:00 AM &ndash; 12:15 PM</td>
+                  <td data-label="Session">Keynote Address I: AI for All &mdash; Global Perspectives</td>
+                  <td data-label="Speaker / Venue">Keynote Speaker Placeholder &bull; Main Auditorium</td>
+                </tr>
+                <tr>
+                  <td data-label="Time">01:30 PM &ndash; 03:30 PM</td>
+                  <td data-label="Session">Technical Paper Presentations (Tracks 1 &ndash; 3)</td>
+                  <td data-label="Speaker / Venue">Session Chairs &bull; Seminar Halls A &amp; B</td>
+                </tr>
+                <tr>
+                  <td data-label="Time">03:45 PM &ndash; 05:00 PM</td>
+                  <td data-label="Session">Hands-on Workshop: Building Responsible Generative AI</td>
+                  <td data-label="Speaker / Venue">Resource Person Placeholder &bull; MCA Computer Lab</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="panel-day2" class="schedule-panel" role="tabpanel" hidden>
+          <div class="table-wrap card">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Time</th>
+                  <th scope="col">Session</th>
+                  <th scope="col">Speaker / Venue</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Time">09:30 AM &ndash; 10:45 AM</td>
+                  <td data-label="Session">Keynote Address II: Ethical &amp; Sustainable AI Systems</td>
+                  <td data-label="Speaker / Venue">Keynote Speaker Placeholder &bull; Main Auditorium</td>
+                </tr>
+                <tr>
+                  <td data-label="Time">11:00 AM &ndash; 01:00 PM</td>
+                  <td data-label="Session">Technical Paper Presentations (Tracks 4 &ndash; 6)</td>
+                  <td data-label="Speaker / Venue">Session Chairs &bull; Seminar Halls A &amp; B</td>
+                </tr>
+                <tr>
+                  <td data-label="Time">02:00 PM &ndash; 03:15 PM</td>
+                  <td data-label="Session">Panel Discussion: Industry-Academia Synergy in AI</td>
+                  <td data-label="Speaker / Venue">Invited Panelists &bull; Main Auditorium</td>
+                </tr>
+                <tr>
+                  <td data-label="Time">03:30 PM &ndash; 04:30 PM</td>
+                  <td data-label="Session">Best Paper Awards &amp; Valedictory Function</td>
+                  <td data-label="Speaker / Venue">Organising Committee &bull; Main Auditorium</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         9. REGISTRATION
+         ===================================================================== -->
+    <section class="section section--white" id="register">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__eyebrow">Participate</span>
+          <h2 class="section-header__title">Registration Fees</h2>
+          <div class="section-header__rule"></div>
+        </div>
+
+        <!-- REPLACE ME: Update fee amounts and the Google Form registration URL -->
+        <div class="registration-box reveal">
+          <div class="table-wrap card">
+            <table class="data-table data-table--fees">
+              <thead>
+                <tr>
+                  <th scope="col">Category</th>
+                  <th scope="col">Early Bird Fee</th>
+                  <th scope="col">Regular Fee</th>
+                  <th scope="col">Includes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Category"><strong>Students &amp; Research Scholars</strong></td>
+                  <td data-label="Early Bird Fee">[TBD]</td>
+                  <td data-label="Regular Fee">[TBD]</td>
+                  <td data-label="Includes">Conference Kit, Sessions, Certificate &amp; Lunch</td>
+                </tr>
+                <tr>
+                  <td data-label="Category"><strong>Faculty / Academicians</strong></td>
+                  <td data-label="Early Bird Fee">[TBD]</td>
+                  <td data-label="Regular Fee">[TBD]</td>
+                  <td data-label="Includes">Conference Kit, Proceedings, Certificate &amp; Lunch</td>
+                </tr>
+                <tr>
+                  <td data-label="Category"><strong>Industry Delegates</strong></td>
+                  <td data-label="Early Bird Fee">[TBD]</td>
+                  <td data-label="Regular Fee">[TBD]</td>
+                  <td data-label="Includes">Full Access, Networking, Certificate &amp; Lunch</td>
+                </tr>
+                <tr>
+                  <td data-label="Category"><strong>Foreign Delegates</strong></td>
+                  <td data-label="Early Bird Fee">[TBD]</td>
+                  <td data-label="Regular Fee">[TBD]</td>
+                  <td data-label="Includes">Full Access, Proceedings, Certificate &amp; Hospitality</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="registration-cta">
+            <p class="registration-cta__note">Complete your registration online via the official conference Google Form.</p>
+            <!-- REPLACE ME: Replace href with the actual Google Form URL -->
+            <a
+              href="https://forms.gle/PLACEHOLDER-CONFERENCE-FORM"
+              class="btn btn--crimson btn--lg"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Register via Google Form
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         10. VENUE & CONTACT
+         ===================================================================== -->
+    <section class="section section--tint" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__eyebrow">Reach Us</span>
+          <h2 class="section-header__title">Venue &amp; Contact</h2>
+          <div class="section-header__rule"></div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-card reveal">
+            <h3 class="contact-card__title">Marian College Kuttikkanam (Autonomous)</h3>
+            <p class="contact-card__dept">PG Department of Computer Applications</p>
+
+            <ul class="contact-list">
+              <li class="contact-list__item">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                <div>
+                  <strong>Address</strong>
+                  <span>Kuttikkanam P.O, Peermade, Idukki District, Kerala, India</span>
+                </div>
+              </li>
+
+              <li class="contact-list__item">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <div>
+                  <strong>College Phone</strong>
+                  <span>
+                    Reception: <a href="tel:+917594971004">+91 7594971004</a> |
+                    Admissions: <a href="tel:+917594971020">+91 7594971020</a>
+                  </span>
+                </div>
+              </li>
+
+              <li class="contact-list__item">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+                <div>
+                  <strong>College Email</strong>
+                  <span><a href="mailto:mariancollege@mariancollege.org">mariancollege@mariancollege.org</a></span>
+                </div>
+              </li>
+
+              <!-- REPLACE ME: Update Convenor's email and phone -->
+              <li class="contact-list__item contact-list__item--highlight">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                  <circle cx="12" cy="7" r="4"/>
+                </svg>
+                <div>
+                  <strong>Conference Convenor (Placeholder)</strong>
+                  <span>
+                    Email: <a href="mailto:convenor.ai4all@mariancollege.org">convenor.ai4all@mariancollege.org</a><br>
+                    Phone: <a href="tel:+910000000000">+91 [Convenor Phone Placeholder]</a>
+                  </span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card map-card reveal">
+            <iframe
+              title="Marian College Kuttikkanam (Autonomous) Location Map"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3934.1378132834425!2d76.96905737420856!3d9.583387080066395!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b064dc8bda5cb29%3A0x3d161914b6967f9!2sMarian%20College%20Kuttikkanam%20(Autonomous)!5e0!3m2!1sen!2sin!4v1682409559915!5m2!1sen!2sin"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       11. FOOTER (Matches Marian College dark footer)
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="https://mariancollege.org/" target="_blank" rel="noopener noreferrer" class="footer-logo-link">
+          <img
+            src="https://mariancollege.org/wp-content/uploads/2023/03/marian-college-white.png"
+            alt="Marian College Kuttikkanam (Autonomous) White Logo"
+            class="footer-logo"
+            width="200"
+            height="56"
+            loading="lazy"
+          >
+        </a>
+        <p class="footer-desc">
+          International Conference on AI for All, organised by the PG Department of Computer Applications, Marian College Kuttikkanam (Autonomous).
+        </p>
+        <div class="social-links" aria-label="Marian College Social Media">
+          <a href="https://www.facebook.com/mariancollegeofficial/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.2-1.5 1.5-1.5h1.7V4.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V11H7.3v3h2.7v8h3.5z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/channel/UCs4nPaNUOC2bi4SM83KwTsA" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/mariancollegeofficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9zm9.75 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/company/mariancollegekuttikkanam/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </a>
+          <a href="https://twitter.com/marian_mck" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About the Conference</a></li>
+          <li><a href="#committee">Committee</a></li>
+          <li><a href="#speakers">Keynote Speakers</a></li>
+          <li><a href="#tracks">Call for Papers / Tracks</a></li>
+          <li><a href="#schedule">Programme Schedule</a></li>
+          <li><a href="#register">Registration</a></li>
+          <li><a href="https://mariancollege.org/" target="_blank" rel="noopener noreferrer">Marian College Main Site</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Get in Touch</h3>
+        <address class="footer-address">
+          <p><strong>Marian College Kuttikkanam (Autonomous)</strong></p>
+          <p>Kuttikkanam P.O, Peermade</p>
+          <p>Idukki District, Kerala, India</p>
+          <p>Reception: <a href="tel:+917594971004">+91 7594971004</a></p>
+          <p>Admissions: <a href="tel:+917594971020">+91 7594971020</a></p>
+          <p>Email: <a href="mailto:mariancollege@mariancollege.org">mariancollege@mariancollege.org</a></p>
+        </address>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom__inner">
+        <p>&copy; Marian College Kuttikkanam Autonomous</p>
+        <p>PG Department of Computer Applications</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
