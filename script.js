@@ -323,7 +323,7 @@ function initNavigation() {
 }
 
 /* ==========================================================================
-   INTERACTIVE TABS (COMMITTEE FILTER & SCHEDULE DAYS)
+   INTERACTIVE TABS (COMMITTEE FILTER)
    ========================================================================== */
 
 function initTabs() {
@@ -338,28 +338,6 @@ function initTabs() {
       tab.classList.add("is-active");
       tab.setAttribute("aria-selected", "true");
       renderCommittee(tab.dataset.committeeFilter);
-    });
-  });
-
-  // Schedule Day 1 / Day 2 tabs
-  const scheduleTabs = document.querySelectorAll(".schedule-tab");
-  const schedulePanels = document.querySelectorAll(".schedule-panel");
-
-  scheduleTabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      const targetId = `panel-${tab.dataset.day}`;
-      scheduleTabs.forEach((t) => {
-        t.classList.remove("is-active");
-        t.setAttribute("aria-selected", "false");
-      });
-      tab.classList.add("is-active");
-      tab.setAttribute("aria-selected", "true");
-
-      schedulePanels.forEach((panel) => {
-        const isMatch = panel.id === targetId;
-        panel.classList.toggle("is-active", isMatch);
-        panel.hidden = !isMatch;
-      });
     });
   });
 }

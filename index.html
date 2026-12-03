@@ -69,11 +69,11 @@
           <li><a href="#about" class="navbar__link">About</a></li>
           <li><a href="#committee" class="navbar__link">Committee</a></li>
           <li><a href="#speakers" class="navbar__link">Speakers</a></li>
-          <li><a href="#schedule" class="navbar__link">Schedule</a></li>
-          <li><a href="#register" class="navbar__link">Register</a></li>
+          <li><a href="#tracks" class="navbar__link">Tracks</a></li>
+          <li><a href="#dates" class="navbar__link">Dates</a></li>
           <li><a href="#contact" class="navbar__link">Contact</a></li>
         </ul>
-        <a href="#register" class="btn btn--primary btn--sm navbar__cta">Register Now</a>
+        <a href="#contact" class="btn btn--primary btn--sm navbar__cta">Contact Us</a>
       </nav>
     </div>
   </header>
@@ -124,8 +124,8 @@
         </div>
 
         <div class="hero__actions">
-          <a href="#register" class="btn btn--crimson">Register Now</a>
-          <a href="#tracks" class="btn btn--outline-light">Call for Papers</a>
+          <a href="#tracks" class="btn btn--crimson">Call for Papers</a>
+          <a href="#contact" class="btn btn--outline-light">Contact Us</a>
         </div>
 
         <!-- Live Countdown Timer (configured via CONFERENCE_DATE in script.js) -->
@@ -371,171 +371,7 @@
     </section>
 
     <!-- =====================================================================
-         8. PROGRAMME SCHEDULE (Tabbed Day 1 / Day 2)
-         ===================================================================== -->
-    <section class="section section--tint" id="schedule">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-header__eyebrow">Agenda</span>
-          <h2 class="section-header__title">Programme Schedule</h2>
-          <div class="section-header__rule"></div>
-        </div>
-
-        <div class="schedule-tabs reveal" role="tablist" aria-label="Conference schedule days">
-          <button type="button" class="schedule-tab is-active" data-day="day1" role="tab" aria-selected="true" aria-controls="panel-day1">Day 1 &mdash; [TBD]</button>
-          <button type="button" class="schedule-tab" data-day="day2" role="tab" aria-selected="false" aria-controls="panel-day2">Day 2 &mdash; [TBD]</button>
-        </div>
-
-        <!-- REPLACE ME: Update schedule rows with confirmed times, speakers, and venues -->
-        <div id="panel-day1" class="schedule-panel is-active reveal" role="tabpanel">
-          <div class="table-wrap card">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th scope="col">Time</th>
-                  <th scope="col">Session</th>
-                  <th scope="col">Speaker / Venue</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td data-label="Time">09:00 AM &ndash; 09:45 AM</td>
-                  <td data-label="Session">Registration &amp; Welcome Kit Distribution</td>
-                  <td data-label="Speaker / Venue">Main Auditorium Lobby</td>
-                </tr>
-                <tr>
-                  <td data-label="Time">09:45 AM &ndash; 10:45 AM</td>
-                  <td data-label="Session">Inaugural Ceremony &amp; Presidential Address</td>
-                  <td data-label="Speaker / Venue">Patrons &amp; Chief Guest &bull; Main Auditorium</td>
-                </tr>
-                <tr>
-                  <td data-label="Time">11:00 AM &ndash; 12:15 PM</td>
-                  <td data-label="Session">Keynote Address I: AI for All &mdash; Global Perspectives</td>
-                  <td data-label="Speaker / Venue">Keynote Speaker Placeholder &bull; Main Auditorium</td>
-                </tr>
-                <tr>
-                  <td data-label="Time">01:30 PM &ndash; 03:30 PM</td>
-                  <td data-label="Session">Technical Paper Presentations (Tracks 1 &ndash; 3)</td>
-                  <td data-label="Speaker / Venue">Session Chairs &bull; Seminar Halls A &amp; B</td>
-                </tr>
-                <tr>
-                  <td data-label="Time">03:45 PM &ndash; 05:00 PM</td>
-                  <td data-label="Session">Hands-on Workshop: Building Responsible Generative AI</td>
-                  <td data-label="Speaker / Venue">Resource Person Placeholder &bull; MCA Computer Lab</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <div id="panel-day2" class="schedule-panel" role="tabpanel" hidden>
-          <div class="table-wrap card">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th scope="col">Time</th>
-                  <th scope="col">Session</th>
-                  <th scope="col">Speaker / Venue</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td data-label="Time">09:30 AM &ndash; 10:45 AM</td>
-                  <td data-label="Session">Keynote Address II: Ethical &amp; Sustainable AI Systems</td>
-                  <td data-label="Speaker / Venue">Keynote Speaker Placeholder &bull; Main Auditorium</td>
-                </tr>
-                <tr>
-                  <td data-label="Time">11:00 AM &ndash; 01:00 PM</td>
-                  <td data-label="Session">Technical Paper Presentations (Tracks 4 &ndash; 6)</td>
-                  <td data-label="Speaker / Venue">Session Chairs &bull; Seminar Halls A &amp; B</td>
-                </tr>
-                <tr>
-                  <td data-label="Time">02:00 PM &ndash; 03:15 PM</td>
-                  <td data-label="Session">Panel Discussion: Industry-Academia Synergy in AI</td>
-                  <td data-label="Speaker / Venue">Invited Panelists &bull; Main Auditorium</td>
-                </tr>
-                <tr>
-                  <td data-label="Time">03:30 PM &ndash; 04:30 PM</td>
-                  <td data-label="Session">Best Paper Awards &amp; Valedictory Function</td>
-                  <td data-label="Speaker / Venue">Organising Committee &bull; Main Auditorium</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================================
-         9. REGISTRATION
-         ===================================================================== -->
-    <section class="section section--white" id="register">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-header__eyebrow">Participate</span>
-          <h2 class="section-header__title">Registration Fees</h2>
-          <div class="section-header__rule"></div>
-        </div>
-
-        <!-- REPLACE ME: Update fee amounts and the Google Form registration URL -->
-        <div class="registration-box reveal">
-          <div class="table-wrap card">
-            <table class="data-table data-table--fees">
-              <thead>
-                <tr>
-                  <th scope="col">Category</th>
-                  <th scope="col">Early Bird Fee</th>
-                  <th scope="col">Regular Fee</th>
-                  <th scope="col">Includes</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td data-label="Category"><strong>Students &amp; Research Scholars</strong></td>
-                  <td data-label="Early Bird Fee">[TBD]</td>
-                  <td data-label="Regular Fee">[TBD]</td>
-                  <td data-label="Includes">Conference Kit, Sessions, Certificate &amp; Lunch</td>
-                </tr>
-                <tr>
-                  <td data-label="Category"><strong>Faculty / Academicians</strong></td>
-                  <td data-label="Early Bird Fee">[TBD]</td>
-                  <td data-label="Regular Fee">[TBD]</td>
-                  <td data-label="Includes">Conference Kit, Proceedings, Certificate &amp; Lunch</td>
-                </tr>
-                <tr>
-                  <td data-label="Category"><strong>Industry Delegates</strong></td>
-                  <td data-label="Early Bird Fee">[TBD]</td>
-                  <td data-label="Regular Fee">[TBD]</td>
-                  <td data-label="Includes">Full Access, Networking, Certificate &amp; Lunch</td>
-                </tr>
-                <tr>
-                  <td data-label="Category"><strong>Foreign Delegates</strong></td>
-                  <td data-label="Early Bird Fee">[TBD]</td>
-                  <td data-label="Regular Fee">[TBD]</td>
-                  <td data-label="Includes">Full Access, Proceedings, Certificate &amp; Hospitality</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <div class="registration-cta">
-            <p class="registration-cta__note">Complete your registration online via the official conference Google Form.</p>
-            <!-- REPLACE ME: Replace href with the actual Google Form URL -->
-            <a
-              href="https://forms.gle/PLACEHOLDER-CONFERENCE-FORM"
-              class="btn btn--crimson btn--lg"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Register via Google Form
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================================
-         10. VENUE & CONTACT
+         8. VENUE & CONTACT
          ===================================================================== -->
     <section class="section section--tint" id="contact">
       <div class="container">
@@ -663,8 +499,8 @@
           <li><a href="#committee">Committee</a></li>
           <li><a href="#speakers">Keynote Speakers</a></li>
           <li><a href="#tracks">Call for Papers / Tracks</a></li>
-          <li><a href="#schedule">Programme Schedule</a></li>
-          <li><a href="#register">Registration</a></li>
+          <li><a href="#dates">Important Dates</a></li>
+          <li><a href="#contact">Venue &amp; Contact</a></li>
           <li><a href="https://mariancollege.org/" target="_blank" rel="noopener noreferrer">Marian College Main Site</a></li>
         </ul>
       </div>
